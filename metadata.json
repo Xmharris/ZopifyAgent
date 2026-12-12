@@ -1,0 +1,6 @@
+{
+  "name": "Shopify AI Master & Store Optimizer",
+  "description": "Comprehensive AI agent and dashboard for Shopify store owners to optimize listings, analyze multi-channel sales, audit UX & checkout, track competitor pricing, and generate high-converting campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
